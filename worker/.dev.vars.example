@@ -1,0 +1,2 @@
+INBOUND_URL=https://your-deployment.convex.site/inbound
+INBOUND_HMAC_SECRET=replace-with-the-same-value-as-convex

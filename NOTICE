@@ -1,0 +1,14 @@
+domain-inbox
+Copyright (c) 2026 Shadrach P. Yepes
+
+Provenance: this project is independently written, clean-room. No code, copy,
+designs, or branding were taken from any commercial product. No code was copied
+from other mail servers or inbox applications.
+
+The implementation follows public specifications and vendor API documentation
+only, including RFC 5322 (message format), RFC 2045 and RFC 2047 (MIME and
+encoded words), RFC 7208 (SPF), RFC 6376 (DKIM), RFC 7489 (DMARC), the
+Cloudflare Email Workers documentation, the Resend HTTP API documentation, and
+the Amazon SES API v2 documentation.
+
+SPDX-License-Identifier: MIT
