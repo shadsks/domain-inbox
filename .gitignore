@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+!.env.example
+.convex/
+worker/.dev.vars
+*.log
+.DS_Store
+/domain-inbox

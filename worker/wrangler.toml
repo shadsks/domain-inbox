@@ -1,0 +1,11 @@
+name = "domain-inbox-inbound"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+# Do not put secrets in this file.
+#   npx wrangler secret put INBOUND_URL
+#   npx wrangler secret put INBOUND_HMAC_SECRET
+#
+# INBOUND_URL looks like https://<deployment>.convex.site/inbound
+# Bind the deployed worker in Cloudflare Email Routing. A catch-all rule
+# sends every recipient on the domain to this worker.
